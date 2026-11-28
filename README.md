@@ -14,4 +14,4 @@ A personal AI assistant, fine-tuned on Gemma 3 4B and available on Ollama.
 ```bash
 ollama run HarshitPatil/daisy
 ```
-[![Ollama — 50+ Pulls](https://img.shields.io/badge/Ollama-50%2B%20Pulls-1D1D1F?style=flat&logo=ollama&logoColor=white)](https://ollama.com/HarshitPatil/daisy)
+[![Ollama — 50+ Pulls](https://img.shields.io/badge/Ollama-50%2B%20Pulls-0d1117?style=flat&logo=ollama&logoColor=white)](https://ollama.com/HarshitPatil/daisy)
