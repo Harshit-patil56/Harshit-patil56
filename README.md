@@ -5,14 +5,10 @@ I'm an **AI/ML Engineer** building AI systems, ML applications, and full-stack p
 
 
 
-### Links
-
-* [Portfolio](https://harshit-patil56.github.io/Harshit-Patil-dev/)
-* [LinkedIn](https://www.linkedin.com/in/harshit-patil)
 
 ### Daisy
 
-My personal AI assistant, fine-tuned on Gemma 3 4B and available on Ollama.
+A personal AI assistant, fine-tuned on Gemma 3 4B and available on Ollama.
 
 
 ```bash
